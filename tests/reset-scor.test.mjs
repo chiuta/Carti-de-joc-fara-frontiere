@@ -1,0 +1,27 @@
+// Resetarea scorului local pe joc. Rulare: node tests/reset-scor.test.mjs
+import {launch, check, summary} from "./_lib.mjs";
+const {browser, page, st} = await launch({reducedMotion: "reduce"});
+await page.waitForTimeout(600);
+const open = async (q) => { await page.fill("#q", q); await page.locator("#catalog .card-entry").first().click(); await page.click("#playbtn"); await page.waitForTimeout(250); };
+const line = () => page.evaluate(() => document.querySelector("#wlstat").textContent);
+const ls = () => page.evaluate(() => JSON.parse(localStorage.getItem("carti-de-joc.wl") || "{}"));
+await open("septic");
+await page.evaluate(() => { septica.scores = [20, 5]; septEnd(); });
+check("1 victorie înregistrată", /1 victorii/.test(await line()), await line());
+check("butonul are nume accesibil", /\S{3,}/.test(await page.getAttribute("#wlreset", "aria-label")));
+await page.click("#wlreset");
+await page.waitForSelector("dialog[open].fff-dlg");
+let bs = await page.$$("dialog[open].fff-dlg button");
+await page.keyboard.press("Escape"); await page.waitForTimeout(300);
+check("Anulare (Esc) păstrează scorul", /1 victorii/.test(await line()));
+await page.click("#wlreset");
+await page.waitForSelector("dialog[open].fff-dlg");
+bs = await page.$$("dialog[open].fff-dlg button");
+await bs[bs.length - 1].click(); await page.waitForTimeout(400);
+check("după confirmare: 0 victorii", /0 victorii · 0 remize · 0 înfrângeri/.test(await line()), await line());
+check("cheia jocului ștearsă din localStorage", !("septica" in await ls()), await ls());
+await page.click("#closeplay");
+await open("blackjack");
+check("Blackjack: fără buton de reset (nu are scor)", await page.$eval("#wlreset", b => b.hidden));
+check("0 erori/CSP/rețea", st.errs.length === 0 && st.net.length === 0, [st.errs, st.net]);
+await browser.close(); summary();
