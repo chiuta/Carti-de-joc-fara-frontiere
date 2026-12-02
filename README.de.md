@@ -68,7 +68,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (wie in der Anwendung angeg
 
 ## Zusammenfassung
 
-Cărți de joc fără frontiere ist ein Atlas in einer einzigen Datei mit 17 nach Familien gruppierten Kartenspielen, mit Suche, Sortierung, Favoriten und acht spielbaren Spielen (Klondike-Solitaire, Krieg, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Es speichert in localStorage nur Favoriten und einen Zähler gespielter Partien und lädt keine externen Ressourcen. Die Oberfläche ist auf Rumänisch. Lizenz MIT (siehe LICENSE).
+Cărți de joc fără frontiere ist ein Atlas in einer einzigen Datei mit 17 nach Familien gruppierten Kartenspielen, mit Suche, Sortierung, Favoriten und acht spielbaren Spielen (Klondike-Solitaire, Krieg, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Es speichert in localStorage nur Favoriten und einen Zähler gespielter Partien und lädt keine externen Ressourcen. Die Oberfläche ist auf Rumänisch. Lizenz Apache-2.0 (siehe LICENSE).
 
 ## Neue Funktionen (v1.1.0)
 

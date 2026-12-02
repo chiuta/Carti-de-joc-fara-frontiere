@@ -59,7 +59,7 @@ Descarcă `index.html` și deschide-l în browser; nu are nevoie de internet (li
 
 ## Licență
 
-Licență MIT — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
+Licență Apache-2.0 — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
 
 ## Mărci
 
@@ -75,7 +75,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (după cum este menționat 
 
 ## Rezumat
 
-Cărți de joc fără frontiere este un atlas într-un singur fișier cu 17 jocuri de cărți grupate pe familii, cu căutare, sortare, favorite și opt jocuri care se pot juca (Solitaire Klondike, Război, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Stochează în localStorage doar favoritele și un contor al jocurilor jucate și nu încarcă resurse externe. Interfața este în română. Licență MIT (vezi LICENSE).
+Cărți de joc fără frontiere este un atlas într-un singur fișier cu 17 jocuri de cărți grupate pe familii, cu căutare, sortare, favorite și opt jocuri care se pot juca (Solitaire Klondike, Război, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Stochează în localStorage doar favoritele și un contor al jocurilor jucate și nu încarcă resurse externe. Interfața este în română. Licență Apache-2.0 (vezi LICENSE).
 
 ## Funcții noi (v1.1.0)
 

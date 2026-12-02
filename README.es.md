@@ -52,7 +52,7 @@ Descarga `index.html` y ábrelo en el navegador; no necesita internet (los enlac
 
 ## Licencia
 
-Licencia MIT — consulta el archivo `LICENSE`. El encabezado de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior de «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para eliminar la contradicción).
+Licencia Apache-2.0 — consulta el archivo `LICENSE`. El encabezado de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior de «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para eliminar la contradicción).
 
 ## Marcas
 
@@ -68,7 +68,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (según se menciona en la a
 
 ## Resumen
 
-Cărți de joc fără frontiere es un atlas de un solo archivo con 17 juegos de cartas agrupados por familias, con búsqueda, ordenación, favoritos y ocho juegos jugables (Solitario Klondike, Guerra, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Solo guarda en localStorage los favoritos y un contador de partidas jugadas, y no carga recursos externos. La interfaz está en rumano. Licencia MIT (consulta LICENSE).
+Cărți de joc fără frontiere es un atlas de un solo archivo con 17 juegos de cartas agrupados por familias, con búsqueda, ordenación, favoritos y ocho juegos jugables (Solitario Klondike, Guerra, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Solo guarda en localStorage los favoritos y un contador de partidas jugadas, y no carga recursos externos. La interfaz está en rumano. Licencia Apache-2.0 (consulta LICENSE).
 
 ## Novedades (v1.1.0)
 

@@ -56,7 +56,7 @@ Download `index.html` and open it in the browser; it does not need internet (the
 
 ## License
 
-MIT License — see the `LICENSE` file. The header in `index.html` and the text in the interface indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed at the audit, 2026-10-11, to eliminate the contradiction).
+Apache License 2.0 — see the `LICENSE` file. The header in `index.html` and the text in the interface indicate the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed at the audit, 2026-10-11, to eliminate the contradiction).
 
 ## Trademarks
 
@@ -72,7 +72,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (as mentioned in the app). 
 
 ## Summary
 
-Cărți de joc fără frontiere is a single-file atlas of 17 card games grouped by family, with search, sorting, favourites and eight playable games (Klondike Solitaire, War, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). It stores only favourites and a played-games counter in localStorage and loads no external resources. UI is in Romanian. Licensed MIT (see LICENSE).
+Cărți de joc fără frontiere is a single-file atlas of 17 card games grouped by family, with search, sorting, favourites and eight playable games (Klondike Solitaire, War, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). It stores only favourites and a played-games counter in localStorage and loads no external resources. UI is in Romanian. Licensed Apache-2.0 (see LICENSE).
 
 ## New features (v1.1.0)
 
