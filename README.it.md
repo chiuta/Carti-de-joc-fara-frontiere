@@ -68,7 +68,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (come indicato nell'applica
 
 ## Riepilogo
 
-Cărți de joc fără frontiere è un atlante in un unico file di 17 giochi di carte raggruppati per famiglie, con ricerca, ordinamento, preferiti e otto giochi giocabili (Solitario Klondike, Guerra, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Memorizza in localStorage solo i preferiti e un contatore delle partite giocate e non carica risorse esterne. L'interfaccia è in rumeno. Con licenza MIT (vedi LICENSE).
+Cărți de joc fără frontiere è un atlante in un unico file di 17 giochi di carte raggruppati per famiglie, con ricerca, ordinamento, preferiti e otto giochi giocabili (Solitario Klondike, Guerra, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). Memorizza in localStorage solo i preferiti e un contatore delle partite giocate e non carica risorse esterne. L'interfaccia è in rumeno. Con licenza Apache-2.0 (vedi LICENSE).
 
 ## Novità (v1.1.0)
 

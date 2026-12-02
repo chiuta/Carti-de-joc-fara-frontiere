@@ -52,7 +52,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben; nincs szüks�
 
 ## Licenc
 
-MIT licenc — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felületen lévő szöveg ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditkor, 2026-10-11-én eltávolítottuk az ellentmondás megszüntetése érdekében).
+Apache-2.0 licenc — lásd a `LICENSE` fájlt. Az `index.html` fejléce és a felületen lévő szöveg ugyanazt a licencet jelzi (a felületen korábban szereplő „CC-BY-SA 4.0” említést az auditkor, 2026-10-11-én eltávolítottuk az ellentmondás megszüntetése érdekében).
 
 ## Védjegyek
 
@@ -68,7 +68,7 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (az alkalmazásban említet
 
 ## Összefoglaló
 
-A Cărți de joc fără frontiere egyetlen fájlból álló atlasz 17, családok szerint csoportosított kártyajátékkal, kereséssel, rendezéssel, kedvencekkel és nyolc játszható játékkal (Klondike pasziánsz, Háború, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). A localStorage-ban csak a kedvenceket és a lejátszott partik számlálóját tárolja, és nem tölt be külső erőforrásokat. A felület román nyelvű. MIT licenc (lásd a LICENSE fájlt).
+A Cărți de joc fără frontiere egyetlen fájlból álló atlasz 17, családok szerint csoportosított kártyajátékkal, kereséssel, rendezéssel, kedvencekkel és nyolc játszható játékkal (Klondike pasziánsz, Háború, Popa Prostul, Macao, Crazy Eights, Septică, Blackjack, Texas Hold'em). A localStorage-ban csak a kedvenceket és a lejátszott partik számlálóját tárolja, és nem tölt be külső erőforrásokat. A felület román nyelvű. Apache-2.0 licenc (lásd a LICENSE fájlt).
 
 ## Újdonságok (v1.1.0)
 

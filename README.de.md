@@ -52,7 +52,7 @@ Lade `index.html` herunter und öffne die Datei im Browser; sie braucht kein Int
 
 ## Lizenz
 
-MIT-Lizenz — siehe Datei `LICENSE`. Der Kopfbereich in `index.html` und der Text in der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis auf „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit am 2026-10-11 entfernt, um den Widerspruch zu beseitigen).
+Apache-2.0-Lizenz — siehe Datei `LICENSE`. Der Kopfbereich in `index.html` und der Text in der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis auf „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit am 2026-10-11 entfernt, um den Widerspruch zu beseitigen).
 
 ## Marken
 
