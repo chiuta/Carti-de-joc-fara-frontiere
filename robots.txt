@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carti-de-joc-fara-frontiere.chiuta.ro/sitemap.xml
