@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nepublicat (claude/improve-2026-12)
+
+- Mesaj `<noscript>` în 8 limbi (ro, en, de, es, fr, hu, it, pt), fără stiluri inline sau resurse externe; test static `tests/noscript.test.mjs`.
+
 ## 2.3.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.
