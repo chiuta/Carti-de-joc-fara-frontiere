@@ -19,8 +19,8 @@
     "carti-de-joc.",
     "carti-de-joc.lang"
   ],
-  "sizeBytes": 1036339,
-  "sha256": "a4fc477f68a76ec73f18295e0a4020939584ddb6f2c44dfa22e745ae331a2a8a",
+  "sizeBytes": 1038777,
+  "sha256": "807546ca6dc9a5446a42a5829f40cce77412aca98ced1887dbc343c27719ad8a",
   "csp": {
     "present": true,
     "directives": {
@@ -33,7 +33,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' sha256×10",
+      "script-src": "'self' sha256×11",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
