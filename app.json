@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "carti-de-joc",
   "name": "Cărți de joc fără frontiere",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "Atlas de jocuri cu cărți, cu opt jocuri jucabile, într-un singur fișier HTML.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "carti-de-joc.",
     "carti-de-joc.lang"
   ],
-  "sizeBytes": 1043771,
-  "sha256": "8f80c15ff7907b4ceaecff56c3b415e390b3cc74c361efc6132066abe7937617",
+  "sizeBytes": 1044450,
+  "sha256": "7d0e66efdbd4576243f087fc2e67a1d823c90d9ad9e53b4684a2dc5045dc4bf1",
   "csp": {
     "present": true,
     "directives": {
